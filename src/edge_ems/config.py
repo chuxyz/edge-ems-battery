@@ -1,0 +1,13 @@
+CONTAINER_ID = "FLOW-BATTERY-001"
+TELEMETRY_INTERVAL_S = 2.0
+SAFETY_INTERVAL_S = 0.05
+TEMP_TRIP_C = 38.0
+MQTT_HOST = "mosquitto"
+MQTT_PORT = 1883
+MQTT_TOPIC = "site/flow-battery/telemetry"
+MQTT_CLIENT_ID = "edge-ems-flow-battery"
+DATABASE_PATH = "/data/telemetry.db"
+HTTP_HOST = "0.0.0.0"
+HTTP_PORT = 8080
+MODBUS_HOST = "0.0.0.0"
+MODBUS_PORT = 5020
